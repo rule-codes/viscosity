@@ -1,6 +1,5 @@
 extension Viscosity {
-    /// Kinematic viscosity: dynamic viscosity over density, stored in square metres per second.
-    public enum Kinematic {}
+    @frozen public enum Kinematic {}
 }
 
 extension Viscosity.Kinematic: Quantity.Kind {
@@ -8,6 +7,5 @@ extension Viscosity.Kinematic: Quantity.Kind {
 }
 
 extension Viscosity.Kinematic {
-    /// An amount of this kind, its scalar in square metres per second.
     public typealias Value<Scalar> = Tagged<Viscosity.Kinematic, Scalar>
 }
