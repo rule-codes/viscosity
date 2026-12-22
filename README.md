@@ -1,11 +1,33 @@
 # viscosity
 
-Use this package when a value is viscosity: how much a fluid resists flowing (dynamic). Start from `Viscosity`, a kind of quantity of quantity, and make an amount with `Viscosity.amount(_:)`; it is a `Viscosity.Value<Scalar>`, a `Tagged<Viscosity, Scalar>`.
+Use this package when a value is viscosity: how much a fluid resists flowing (dynamic).
 
-## Laws
+Class: atom.
 
-- An amount of viscosity is stored in pascal seconds, the coherent SI unit, and is laid out exactly as its scalar.
-- Its dimension is length: -1, mass: 1, time: -1 (exponents of the base dimensions).
-- Amounts of viscosity add, scale and compare as quantity gives every kind; they never mix with another kind, even one of the same dimension.
-- `Viscosity.Kinematic` is kinematic viscosity: dynamic viscosity over density, in square metres per second, of dimension length: 2, time: -1.
-- A dynamic viscosity over a density is a kinematic viscosity, and a kinematic viscosity times a density is a dynamic viscosity.
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/viscosity", branch: "main")`
+- `.product(name: "Viscosity", package: "viscosity")`
+
+## Products
+
+- `Viscosity` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Interface
+
+### Viscosity
+
+- `Viscosity` (enum)
+- `Viscosity.Kinematic` (enum)
+- `Viscosity.Kinematic.Value` (typealias)
+- `Viscosity.Value` (typealias)
