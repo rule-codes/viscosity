@@ -1,5 +1,5 @@
 extension Viscosity {
-    @frozen public enum Kinematic {}
+    public enum Kinematic {}
 }
 
 extension Viscosity.Kinematic: Quantity.Kind {
